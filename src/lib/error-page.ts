@@ -5,6 +5,7 @@ export function renderErrorPage(): string {
     <meta charset="utf-8" />
     <title>This page didn't load</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <style>
       body { font: 15px/1.5 system-ui, -apple-system, sans-serif; background: #fafafa; color: #111; display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 1.5rem; }
       .card { max-width: 28rem; width: 100%; text-align: center; padding: 2rem; }
@@ -18,6 +19,7 @@ export function renderErrorPage(): string {
   </head>
   <body>
     <div class="card">
+      <img src="/logo.png" alt="Eazisols Real Estate" width="800" height="534" style="display:block;height:4rem;width:auto;margin:0 auto 1.25rem" />
       <h1>This page didn't load</h1>
       <p>Something went wrong on our end. You can try refreshing or head back home.</p>
       <div class="actions">

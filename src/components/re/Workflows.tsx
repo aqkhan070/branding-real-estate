@@ -216,7 +216,7 @@ export function Workflows() {
   );
 
   return (
-    <section id="workflows" className="scroll-mt-16 bg-ink text-ink-foreground">
+    <section id="workflows" className="scroll-mt-20 bg-ink text-ink-foreground">
       <div className="mx-auto max-w-7xl px-5 pt-24 md:px-8 md:pt-32">
         <p className="eyebrow text-accent">Cinematic workflows</p>
         <h2 className="mt-4 max-w-3xl text-4xl font-light leading-tight md:text-5xl">See how the pieces work together.</h2>

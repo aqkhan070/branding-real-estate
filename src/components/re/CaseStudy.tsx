@@ -9,6 +9,7 @@ import pHighlight3 from "@/assets/primeliste/primeliste-highlight-image-3.avif";
 import sBanner from "@/assets/sukna/Banner.png";
 import sProperties from "@/assets/sukna/Properties.png";
 import sHome from "@/assets/sukna/Home.png";
+import { BrandLogo } from "./SiteChrome";
 import { CONTACT_URL, PRIMELISTE_CASE_URL, PRIMELISTE_LIVE_URL } from "./links";
 
 const SUKNA_URL = "https://sukna.eazisols.com";
@@ -81,7 +82,7 @@ function Feature({ t, d }: { t: string; d: number }) {
 
 export function CaseStudy() {
   return (
-    <section id="case-study" className="scroll-mt-16 bg-secondary py-24 md:py-32">
+    <section id="case-study" className="scroll-mt-20 bg-secondary py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <p className="eyebrow text-muted-foreground">Live products · Built by Eazisols</p>
         <h2 className="mt-4 max-w-2xl text-4xl font-light leading-tight md:text-5xl">Real platforms, running today.</h2>
@@ -145,8 +146,9 @@ export function CaseStudy() {
 
 export function ContactCta() {
   return (
-    <section id="contact" className="scroll-mt-16 bg-ink py-24 text-ink-foreground md:py-32">
+    <section id="contact" className="scroll-mt-20 bg-ink py-24 text-ink-foreground md:py-32">
       <div className="mx-auto max-w-4xl px-5 text-center md:px-8">
+        <BrandLogo className="mx-auto mb-8 h-16 sm:h-20" />
         <p className="eyebrow text-accent">Consultation</p>
         <h2 className="mt-4 text-4xl font-light leading-tight md:text-6xl">Tell us what your clients should be able to do.</h2>
         <p className="mx-auto mt-5 max-w-xl text-ink-muted">Brokerage, developer, property manager, or marketplace founder — we'll map the right software with you.</p>

@@ -126,7 +126,7 @@ export function Services() {
   const cur = services[idx] ?? services[0];
 
   return (
-    <section id="services" className="scroll-mt-16 bg-background py-24 md:py-32">
+    <section id="services" className="scroll-mt-20 bg-background py-24 md:py-32">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 md:px-8 lg:grid-cols-[1fr_1.4fr]">
         <div className="lg:sticky lg:top-24 lg:self-start">
           <p className="eyebrow text-muted-foreground">What we build</p>
