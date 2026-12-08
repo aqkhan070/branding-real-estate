@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SiteFooter, SiteHeader } from "@/components/re/SiteChrome";
+import { SiteFooter, SiteHeader, WhatsAppButton } from "@/components/re/SiteChrome";
 import { Hero } from "@/components/re/Hero";
 import { Services } from "@/components/re/Services";
 import { Workflows } from "@/components/re/Workflows";
@@ -34,6 +34,7 @@ function Index() {
         <ContactCta />
       </main>
       <SiteFooter />
+      <WhatsAppButton />
     </>
   );
 }
